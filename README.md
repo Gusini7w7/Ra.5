@@ -37,3 +37,12 @@ Consultar les capçaleres del correu	Localitzar SPF, DKIM, DMARC i Received	Pend
 - DKIM: Utilitza una signatura digital per verificar que el missatge és autèntic i no ha estat modificat.
 - DMARC: Estableix què s'ha de fer quan un correu no supera les comprovacions SPF o DKIM.
 - Received: Mostra els diferents servidors pels quals ha passat un missatge fins a arribar al destinatari.
+8. Pressupost del viatge:https://docs.google.com/spreadsheets/d/1PugoN5HtMt_EmFvirJH0HTz1dgoUTLfbDPiMtIxaYpQ/edit?usp=sharing
+Hem elaborat un full de càlcul amb Google Sheets per calcular les despeses del viatge a Marsella. Hi podem incloure el transport, l'allotjament, els àpats, les entrades a monuments i altres activitats.
+
+Enllaç al pressupost: Obrir Google Sheets
+9. Calendari del nostre viatge
+Hem creat un calendari amb Google Calendar per organitzar els cinc dies de vacances a Marsella. Hi hem introduït les dates, les visites i les activitats que farem cada dia, juntament amb les seves ubicacions.
+
+10. Per si acas aqui teniu un docs amb tota l'informacio del vaitje, els llocs que visitarem i tambe teniu unes captures amb el calendari
+11. https://docs.google.com/document/d/1TMZ5jYF1DROLuSBUAtlkI2fXyysAqstWd4XCuSHW7-s/edit?usp=sharing
